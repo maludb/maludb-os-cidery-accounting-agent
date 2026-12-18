@@ -1,0 +1,6 @@
+{
+  "name": "cidery-accounting",
+  "description": "The Cidery accounting agent: keeps the company's ledger (MaluOS General Ledger, Oracle NetSuite, or a file export) in step with the Cidery's accounting outbox — setup and account mapping, syncing, exceptions, reconciliation.",
+  "version": "0.1.0",
+  "author": { "name": "MaluDB" }
+}

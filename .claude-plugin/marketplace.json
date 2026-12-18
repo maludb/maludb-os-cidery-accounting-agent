@@ -1,0 +1,11 @@
+{
+  "name": "maludb-cidery",
+  "owner": { "name": "MaluDB" },
+  "plugins": [
+    {
+      "name": "cidery-accounting",
+      "source": "./",
+      "description": "The Cidery accounting agent: the ledger kept in step with the Cidery, whatever ledger the company uses."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+config/ledger.env
+config/mapping.json
+config/sync.log
+config/export/
+__pycache__/
+*.pyc

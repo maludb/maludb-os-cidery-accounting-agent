@@ -1,0 +1,14 @@
+# The deterministic pass: every pending event into the ledger. No model runs here.
+# Install: copy both units to /etc/systemd/system, set the paths and the user, then
+#   systemctl daemon-reload && systemctl enable --now cidery-ledger-sync.timer
+[Unit]
+Description=Cidery accounting agent: send the outbox to the ledger
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=cidery-ledger
+Environment=CIDERY_LEDGER_HOME=/etc/cidery-ledger
+ExecStart=/opt/cidery-accounting-agent/bin/cidery-ledger sync
+# 1 = something waits for a decision (the agent's ledger-exceptions skill); it is not a failed unit.
+SuccessExitStatus=1
